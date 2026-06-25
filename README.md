@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a 3rd year Electronics and Communication Engineering student. passionate about embedded systems.
+I am Pre-final Electronics and Communication Engineering student passionate about embedded systems, IoT, and electronics design, with strong analytical and problem-solving skills."
 
 
 ## 🌐 Socials:
